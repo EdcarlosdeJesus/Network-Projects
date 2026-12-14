@@ -1,45 +1,45 @@
 # 🌐 Portfólio de Projetos em Redes de Computadores
 
-👋 Bem-vindo ao meu portfólio de projetos dedicados a **redes de computadores**! Este repositório reúne uma série de laboratórios, projetos práticos e estudos de caso que demonstram meu aprendizado e habilidades nesta área fascinante. Aqui, você encontrará conteúdos que vão desde a **resolução de problemas** até a **segurança de redes**.
+👋 Welcome to my portfolio of projects dedicated to **computer networks**! This repository brings together a collection of labs, practical projects, and case studies that showcase my learning and skills in this fascinating field. Here, you will find content covering everything from **troubleshooting** to **network security**.
 
 ## 📚 Índice
 
-- [Introdução](#introdução)
-- [Projetos](#projetos)
-- [Projetos Caseiros](#projetos-caseiros)
-- [Tecnologias Utilizadas](#tecnologias-utilizadas)
-- [Como Contribuir](#como-contribuir)
-- [Licença](#licença)
+- [Introduction](#introduction)
+- [Projects](#projects)
+- [Personal Projects](#personal-projects)
+- [Technologies Used](#technologies-used)
+- [How to Contribute](#how-to-contribute)
+- [License](#license)
 
-## 🛠️ Introdução
+## 🛠️ Introduction
 
-As redes de computadores são a espinha dorsal da comunicação moderna. Este repositório é um reflexo do meu comprometimento em aprender sobre sua configuração, manutenção e segurança. Cada projeto aqui apresentado foi desenvolvido com o objetivo de resolver problemas práticos e aprimorar minhas habilidades.
+Computer networks are the backbone of modern communication. This repository reflects my commitment to learning about their configuration, maintenance, and security. Each project presented here was developed with the goal of solving practical problems and honing my skills.
 
-## 📁 Projetos
+## 📁 Projects
 
- ### 💻🛠️ Projetos Caseiros
+ ### 💻🛠️ DIY Projects
 
  
 
 1. **Ping / ICMP / Tracert** 📶
-   - Descrição: Configuração e resolução de problemas de rede.
+   - Description: Network configuration and troubleshooting.
    - [Ver Projeto](https://github.com/EdcarlosdeJesus/Network_Lab_Exercises)
 
  
  
-## ⚙️ Tecnologias Utilizadas
+## ⚙️ Technologies Used
 
 - **Vms** 🖥️
  
 
-## 🤝 Como Contribuir
+## 🤝 How to Contribute
 
-Se você deseja contribuir para este repositório ou tem sugestões, sinta-se à vontade para abrir uma issue ou enviar um pull request. Estou sempre aberto a melhorias e novas ideias!
+If you would like to contribute to this repository or have any suggestions, feel free to open an issue or submit a pull request. I am always open to improvements and new ideas!
 
-## 📜 Licença
+## 📜 License
 
-Este projeto está licenciado sob a **Licença MIT**. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for more details.
 
 ---
 
-🙏 Agradeço por visitar meu portfólio! Espero que você encontre os projetos úteis e inspiradores. 🌟
+🙏 Thanks for visiting my portfolio! I hope you find the projects useful and inspiring. 🌟
