@@ -1,15 +1,15 @@
-# 🌐 Portfólio de Projetos em Redes de Computadores
+# 🌐 Portfolio of Projects in Computer Networks
 
 👋 Welcome to my portfolio of projects dedicated to **computer networks**! This repository brings together a collection of labs, practical projects, and case studies that showcase my learning and skills in this fascinating field. Here, you will find content covering everything from **troubleshooting** to **network security**.
 
-## 📚 Índice
+## 📚 Index
 
-- [Introduction](#introduction)
-- [Projects](#projects)
-- [Personal Projects](#personal-projects)
-- [Technologies Used](#technologies-used)
-- [How to Contribute](#how-to-contribute)
-- [License](#license)
+- [Introduction] 
+- [Projects] 
+- [Personal Projects] 
+- [Technologies Used] 
+- [How to Contribute] 
+- [License] 
 
 ## 🛠️ Introduction
 
