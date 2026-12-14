@@ -23,7 +23,7 @@ Computer networks are the backbone of modern communication. This repository refl
 
 1. **Ping / ICMP / Tracert** 📶
    - Description: Network configuration and troubleshooting.
-   - [Ver Projeto](https://github.com/EdcarlosdeJesus/Network_Lab_Exercises)
+   - [View Project](https://github.com/EdcarlosdeJesus/Network_Lab_Exercises)
 
  
  
